@@ -1,0 +1,1400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sharveswar M - Portfolio | Advanced Programming Practice</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="spinner"></div>
+        <p>Loading Portfolio...</p>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-code"></i>
+                <span>Sharveswar.M</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="#about" class="nav-link"><i class="fas fa-user"></i> About</a></li>
+                <li><a href="#projects" class="nav-link"><i class="fas fa-briefcase"></i> Projects</a></li>
+                <li><a href="#github" class="nav-link"><i class="fab fa-github"></i> GitHub</a></li>
+                <li><a href="#certificates" class="nav-link"><i class="fas fa-certificate"></i> Certificates</a></li>
+                <li><a href="#curricula" class="nav-link"><i class="fas fa-book"></i> E-Curricula</a></li>
+                <li><a href="#hackerrank" class="nav-link"><i class="fas fa-code"></i> HackerRank</a></li>
+                <li><a href="#contact" class="nav-link"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Scroll Progress Bar -->
+    <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="typing-text">Hi, I'm Sharveswar M</span>
+                </h1>
+                <p class="hero-subtitle">Full Stack Developer | CS Student | Problem Solver</p>
+                <p class="hero-description">
+                    Advanced Programming Practice Portfolio - 21CSC203P<br>
+                    SRM Institute of Science and Technology
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        <i class="fas fa-briefcase"></i> View Projects
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <i class="fas fa-envelope"></i> Contact Me
+                    </a>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/Sharveswar007" target="_blank" class="social-icon">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/sharveswar-madasamy" target="_blank" class="social-icon">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="mailto:sharveswar007@gmail.com" class="social-icon">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="https://sharveswar-madasamy-portifilo.netlify.app/" target="_blank" class="social-icon">
+                        <i class="fas fa-globe"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="profile-card">
+                    <div class="profile-img-wrapper">
+                        <img src="https://avatars.githubusercontent.com/u/197926896?v=4" alt="Sharveswar M" class="profile-img">
+                        <div class="status-indicator"></div>
+                    </div>
+                    <div class="profile-stats">
+                        <div class="stat">
+                            <i class="fas fa-code"></i>
+                            <span>39+ Repos</span>
+                        </div>
+                        <div class="stat">
+                            <i class="fas fa-star"></i>
+                            <span>195 Contributions</span>
+                        </div>
+                        <div class="stat">
+                            <i class="fas fa-trophy"></i>
+                            <span>5★ HackerRank</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get to Know Me</span>
+                <h2 class="section-title">About Me</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="lead">
+                        I am <strong>Sharveswar M</strong>, an aspiring full-stack developer and Computer Science Engineering 
+                        student with a strong passion for web development, software engineering, and problem-solving.
+                    </p>
+                    <p>
+                        My journey in programming began early – I started learning HTML basics in 10th grade and transitioned 
+                        to Python in 12th grade, demonstrating my commitment to continuous learning.
+                    </p>
+                    <p>
+                        I am proficient in multiple programming languages including <strong>Python</strong>, <strong>Java</strong>, 
+                        and <strong>JavaScript</strong>, with hands-on experience in modern web technologies such as HTML5, CSS3, 
+                        Bootstrap, React, Node.js, Express.js, and MongoDB.
+                    </p>
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                            <div class="stat-info">
+                                <h3>556197</h3>
+                                <p>HackerRank Rank</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="stat-info">
+                                <h3>235/400</h3>
+                                <p>HackerRank Points</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fab fa-github"></i>
+                            </div>
+                            <div class="stat-info">
+                                <h3>39+</h3>
+                                <p>GitHub Repositories</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-code-branch"></i>
+                            </div>
+                            <div class="stat-info">
+                                <h3>195</h3>
+                                <p>Contributions</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skills-container">
+                    <h3>Technical Skills</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>Python</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>JavaScript</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>Java</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>HTML & CSS</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>SQL</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">My Work</span>
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="projects-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web Development</button>
+                <button class="filter-btn" data-filter="backend">Backend</button>
+                <button class="filter-btn" data-filter="hardware">Hardware</button>
+            </div>
+
+            <!-- Hero Project: Bloggify -->
+            <div class="hero-project">
+                <div class="hero-project-content">
+                    <div class="hero-project-info">
+                        <div class="hero-tags">
+                            <span class="hero-tag">Featured Project</span>
+                            <span class="hero-tag">Full-Stack</span>
+                            <span class="hero-tag">AI-Powered</span>
+                        </div>
+                        <h2 class="hero-project-title">Bloggify - AI-Powered Blogging Platform</h2>
+                        <p class="hero-project-description">
+                            A comprehensive, production-ready blogging platform with AI content generation using Groq LLaMA 3.1, 
+                            real-time engagement features, Google OAuth 2.0 authentication, and advanced analytics. Built with 
+                            FastAPI (Python) backend, Supabase PostgreSQL database, and modern JavaScript frontend with TailwindCSS.
+                        </p>
+                        
+                        <div class="hero-features">
+                            <div class="hero-feature">
+                                <i class="fas fa-robot"></i>
+                                <span>AI Content Generation</span>
+                            </div>
+                            <div class="hero-feature">
+                                <i class="fas fa-comments"></i>
+                                <span>Real-time Comments</span>
+                            </div>
+                            <div class="hero-feature">
+                                <i class="fas fa-chart-line"></i>
+                                <span>Advanced Analytics</span>
+                            </div>
+                            <div class="hero-feature">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>OAuth 2.0 Security</span>
+                            </div>
+                            <div class="hero-feature">
+                                <i class="fas fa-language"></i>
+                                <span>Multi-language (30+)</span>
+                            </div>
+                            <div class="hero-feature">
+                                <i class="fas fa-mobile-alt"></i>
+                                <span>Fully Responsive</span>
+                            </div>
+                        </div>
+
+                        <div class="hero-tech-stack">
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">FastAPI</span>
+                            <span class="tech-badge">JavaScript</span>
+                            <span class="tech-badge">Supabase</span>
+                            <span class="tech-badge">PostgreSQL</span>
+                            <span class="tech-badge">TailwindCSS</span>
+                            <span class="tech-badge">Groq AI</span>
+                            <span class="tech-badge">OAuth 2.0</span>
+                        </div>
+
+                        <div class="hero-project-actions">
+                            <a href="https://bloggify-y0jal.sevalla.app" target="_blank" class="hero-btn hero-btn-primary">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                            <a href="https://github.com/Sharveswar007/Blogging-platform-project" target="_blank" class="hero-btn hero-btn-secondary">
+                                <i class="fab fa-github"></i> View Code
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-project-visual">
+                        <div class="hero-project-image">
+                            <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png" alt="Bloggify Platform">
+                            <div class="hero-stats">
+                                <div class="hero-stat">
+                                    <i class="fas fa-code"></i>
+                                    <span>3000+ Lines</span>
+                                </div>
+                                <div class="hero-stat">
+                                    <i class="fas fa-database"></i>
+                                    <span>8+ Tables</span>
+                                </div>
+                                <div class="hero-stat">
+                                    <i class="fas fa-cog"></i>
+                                    <span>REST API</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1: Portfolio Website -->
+                <div class="project-card" data-category="web">
+                    <div class="project-image">
+                        <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png" alt="Portfolio">
+                        <div class="project-overlay">
+                            <a href="https://sharveswar-madasamy-portifilo.netlify.app/" target="_blank" class="project-link">
+                                <i class="fas fa-globe"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">Bootstrap</span>
+                        </div>
+                        <h3>Portfolio Website</h3>
+                        <p>Personal portfolio showcasing skills, projects, and professional journey. Deployed on Netlify.</p>
+                        <div class="project-footer">
+                            <span class="project-status">
+                                <i class="fas fa-circle"></i> Live
+                            </span>
+                            <div class="project-links">
+                                <a href="https://sharveswar-madasamy-portifilo.netlify.app/" target="_blank" class="project-btn">
+                                    <i class="fas fa-globe"></i> View Live
+                                </a>
+                                <a href="https://github.com/Sharveswar007/protifilo" target="_blank" class="project-btn project-btn-secondary">
+                                    <i class="fab fa-github"></i> Code
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Drum Kit -->
+                <div class="project-card" data-category="web">
+                    <div class="project-image">
+                        <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" alt="Drum Kit">
+                        <div class="project-overlay">
+                            <a href="https://sharveswar007.github.io/Drum-kit-site/" target="_blank" class="project-link">
+                                <i class="fas fa-globe"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                        </div>
+                        <h3>Drum Kit Site</h3>
+                        <p>Interactive drum kit web application. Play different drum sounds by clicking or using keyboard keys.</p>
+                        <div class="project-footer">
+                            <span class="project-status">
+                                <i class="fas fa-circle"></i> Live
+                            </span>
+                            <div class="project-links">
+                                <a href="https://sharveswar007.github.io/Drum-kit-site/" target="_blank" class="project-btn">
+                                    <i class="fas fa-globe"></i> View Live
+                                </a>
+                                <a href="https://github.com/Sharveswar007/Drum-kit-site" target="_blank" class="project-btn project-btn-secondary">
+                                    <i class="fab fa-github"></i> Code
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Project Hub -->
+                <div class="project-card" data-category="web">
+                    <div class="project-image">
+                        <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png" alt="Project Hub">
+                        <div class="project-overlay">
+                            <a href="https://rpprojecthub.netlify.app/" target="_blank" class="project-link">
+                                <i class="fas fa-globe"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Web App</span>
+                        </div>
+                        <h3>Project Hub</h3>
+                        <p>Web application project hub with modern UI/UX. Showcasing multiple projects and interactive features.</p>
+                        <div class="project-footer">
+                            <span class="project-status">
+                                <i class="fas fa-circle"></i> Live
+                            </span>
+                            <div class="project-links">
+                                <a href="https://rpprojecthub.netlify.app/" target="_blank" class="project-btn">
+                                    <i class="fas fa-globe"></i> View Live
+                                </a>
+                                <a href="https://github.com/Sharveswar007?tab=repositories" target="_blank" class="project-btn project-btn-secondary">
+                                    <i class="fab fa-github"></i> Code
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: SISCO AI -->
+                <div class="project-card" data-category="web">
+                    <div class="project-image">
+                        <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/artificial-intelligence/artificial-intelligence.png" alt="SISCO AI">
+                        <div class="project-overlay">
+                            <a href="https://celebrated-cendol-40ca35.netlify.app/" target="_blank" class="project-link">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                            <a href="https://github.com/Sharveswar007?tab=repositories" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">AI/ML</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">Machine Learning</span>
+                        </div>
+                        <h3>SISCO AI</h3>
+                        <p>AI-powered system with machine learning capabilities. Advanced algorithms for intelligent data processing and analysis.</p>
+                        <div class="project-footer">
+                            <a href="https://celebrated-cendol-40ca35.netlify.app/" target="_blank" class="demo-btn">
+                                <i class="fas fa-eye"></i> Live Demo
+                            </a>
+                            <a href="https://github.com/Sharveswar007?tab=repositories" target="_blank" class="project-btn">
+                                View Code <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5: Chat-Bot -->
+                <div class="project-card" data-category="backend">
+                    <div class="project-image">
+                        <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mongodb/mongodb.png" alt="Chat-Bot">
+                        <div class="project-overlay">
+                            <a href="https://github.com/Sharveswar007/Chat-Bot" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">MongoDB</span>
+                            <span class="tag">Node.js</span>
+                        </div>
+                        <h3>Chat-Bot Application</h3>
+                        <p>Real-time chat bot with MongoDB integration. Features messaging, data persistence, and RESTful API design.</p>
+                        <div class="project-footer">
+                            <span class="project-status">
+                                <i class="fas fa-circle"></i> Active
+                            </span>
+                            <a href="https://github.com/Sharveswar007/Chat-Bot" target="_blank" class="project-btn">
+                                View Code <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6: Java Practice -->
+                <div class="project-card" data-category="backend">
+                    <div class="project-image">
+                        <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/java/java.png" alt="Java Practice">
+                        <div class="project-overlay">
+                            <a href="https://github.com/Sharveswar007/Java-Practice-Codes" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">Java</span>
+                            <span class="tag">OOP</span>
+                            <span class="tag">DSA</span>
+                        </div>
+                        <h3>Java Practice Codes</h3>
+                        <p>Comprehensive Java repository with OOP concepts, data structures, algorithms, and best practices.</p>
+                        <div class="project-footer">
+                            <span class="project-status">
+                                <i class="fas fa-circle"></i> Active
+                            </span>
+                            <a href="https://github.com/Sharveswar007/Java-Practice-Codes" target="_blank" class="project-btn">
+                                View Code <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 7: Book Buddy -->
+                <div class="project-card" data-category="web">
+                    <div class="project-image">
+                        <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/typescript/typescript.png" alt="Book Buddy">
+                        <div class="project-overlay">
+                            <a href="https://github.com/Sharveswar007/v0-supabase-authentication-Book-Buddy-website" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">TypeScript</span>
+                            <span class="tag">Supabase</span>
+                            <span class="tag">React</span>
+                        </div>
+                        <h3>Book Buddy Website</h3>
+                        <p>Book management system with Supabase authentication, user profiles, and catalog management.</p>
+                        <div class="project-footer">
+                            <span class="project-status">
+                                <i class="fas fa-circle"></i> Complete
+                            </span>
+                            <a href="https://github.com/Sharveswar007/v0-supabase-authentication-Book-Buddy-website" target="_blank" class="project-btn">
+                                View Code <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 8: S-News App -->
+                <div class="project-card" data-category="web">
+                    <div class="project-image">
+                        <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" alt="S-News">
+                        <div class="project-overlay">
+                            <a href="https://github.com/Sharveswar007/S-News-App" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">API</span>
+                            <span class="tag">Node.js</span>
+                        </div>
+                        <h3>S-News App</h3>
+                        <p>News aggregation application with API integration, category filtering, and responsive UI.</p>
+                        <div class="project-footer">
+                            <span class="project-status">
+                                <i class="fas fa-circle"></i> Complete
+                            </span>
+                            <a href="https://github.com/Sharveswar007/S-News-App" target="_blank" class="project-btn">
+                                View Code <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 9: Arduino Projects -->
+                <div class="project-card" data-category="hardware">
+                    <div class="project-image">
+                        <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/arduino/arduino.png" alt="Arduino">
+                        <div class="project-overlay">
+                            <a href="https://github.com/Sharveswar007/parking-sensor-using-ardunio" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">Arduino</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">IoT</span>
+                        </div>
+                        <h3>Arduino Projects</h3>
+                        <p>IoT projects including parking sensor and voting system using Arduino and Python integration.</p>
+                        <div class="project-footer">
+                            <span class="project-status">
+                                <i class="fas fa-circle"></i> Complete
+                            </span>
+                            <a href="https://github.com/Sharveswar007/parking-sensor-using-ardunio" target="_blank" class="project-btn">
+                                View Code <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GitHub Section -->
+    <section id="github" class="section github-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Code Repository</span>
+                <h2 class="section-title">GitHub Profile</h2>
+                <div class="title-underline"></div>
+                <a href="https://github.com/Sharveswar007" target="_blank" class="github-connect-btn">
+                    <i class="fab fa-github"></i> Connect on GitHub
+                </a>
+            </div>
+
+            <div class="github-content">
+                <div class="github-stats">
+                    <div class="stat-box">
+                        <i class="fab fa-github"></i>
+                        <h3>39+</h3>
+                        <p>Repositories</p>
+                    </div>
+                    <div class="stat-box">
+                        <i class="fas fa-code-branch"></i>
+                        <h3>195</h3>
+                        <p>Contributions</p>
+                    </div>
+                    <div class="stat-box">
+                        <i class="fas fa-users"></i>
+                        <h3>8</h3>
+                        <p>Followers</p>
+                    </div>
+                    <div class="stat-box">
+                        <i class="fas fa-star"></i>
+                        <h3>Active</h3>
+                        <p>Developer</p>
+                    </div>
+                </div>
+
+                <div class="github-repos">
+                    <h3>Featured Repositories</h3>
+                    <div class="repos-grid">
+                        <div class="repo-card">
+                            <div class="repo-header">
+                                <i class="fab fa-github"></i>
+                                <h4>Chat-Bot</h4>
+                            </div>
+                            <p>Full-stack chat bot application with MongoDB integration</p>
+                            <div class="repo-footer">
+                                <span class="repo-lang">
+                                    <i class="fas fa-circle" style="color: #f1e05a;"></i> JavaScript
+                                </span>
+                                <a href="https://github.com/Sharveswar007/Chat-Bot" target="_blank">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="repo-card">
+                            <div class="repo-header">
+                                <i class="fab fa-github"></i>
+                                <h4>Java-Practice-Codes</h4>
+                            </div>
+                            <p>Comprehensive Java programming practice repository</p>
+                            <div class="repo-footer">
+                                <span class="repo-lang">
+                                    <i class="fas fa-circle" style="color: #b07219;"></i> Java
+                                </span>
+                                <a href="https://github.com/Sharveswar007/Java-Practice-Codes" target="_blank">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="https://github.com/Sharveswar007" target="_blank" class="btn btn-primary">
+                        <i class="fab fa-github"></i> View All Repositories
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates" class="section certificates-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Achievements</span>
+                <h2 class="section-title">Certificates & Achievements</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <!-- NPTEL Certificates - Top Row -->
+            <div class="nptel-certificates">
+                <h3 class="cert-section-title"><i class="fas fa-graduation-cap"></i> NPTEL Certifications</h3>
+                <div class="certificates-grid-nptel">
+                    <div class="cert-card-image" data-cert="nptel1">
+                        <div class="cert-image-wrapper">
+                            <img src="images/NPTEL Fundamentals of Object Oriented Programming.png" alt="NPTEL OOP Certificate" onerror="this.src='https://via.placeholder.com/400x300/6366f1/ffffff?text=NPTEL+OOP'">
+                            <div class="cert-overlay">
+                                <i class="fas fa-search-plus"></i>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <h4>Fundamentals of Object Oriented Programming</h4>
+                            <p>NPTEL</p>
+                            <span class="cert-tag">Certified</span>
+                        </div>
+                    </div>
+
+                    <div class="cert-card-image" data-cert="nptel2">
+                        <div class="cert-image-wrapper">
+                            <img src="images/Python for Data Science.png" alt="Python for Data Science" onerror="this.src='https://via.placeholder.com/400x300/6366f1/ffffff?text=Python+Data+Science'">
+                            <div class="cert-overlay">
+                                <i class="fas fa-search-plus"></i>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <h4>Python for Data Science</h4>
+                            <p>NPTEL</p>
+                            <span class="cert-tag">Certified</span>
+                        </div>
+                    </div>
+
+                    <div class="cert-card-image" data-cert="nptel3">
+                        <div class="cert-image-wrapper">
+                            <img src="images/CSS3_ infosys springboard.png" alt="CSS3 Certificate" onerror="this.src='https://via.placeholder.com/400x300/6366f1/ffffff?text=CSS3+Certification'">
+                            <div class="cert-overlay">
+                                <i class="fas fa-search-plus"></i>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <h4>CSS3: The Language</h4>
+                            <p>Infosys Springboard</p>
+                            <span class="cert-tag">Certified</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Other Certificates -->
+            <div class="other-certificates">
+                <h3 class="cert-section-title"><i class="fas fa-trophy"></i> Additional Certifications & Achievements</h3>
+                <div class="certificates-grid">
+                    <div class="cert-card-image" data-cert="html5">
+                        <div class="cert-image-wrapper">
+                            <img src="images/HTML5 -The Language infosys springboard.png" alt="HTML5 Certificate" onerror="this.src='https://via.placeholder.com/400x300/10b981/ffffff?text=HTML5'">
+                            <div class="cert-overlay">
+                                <i class="fas fa-search-plus"></i>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <h4>HTML5: The Language</h4>
+                            <p>Infosys Springboard</p>
+                            <span class="cert-tag">Completed</span>
+                        </div>
+                    </div>
+
+                    <div class="cert-card-image" data-cert="cpp">
+                        <div class="cert-image-wrapper">
+                            <img src="images/C++ starting.jpg" alt="C++ Certificate" onerror="this.src='https://via.placeholder.com/400x300/8b5cf6/ffffff?text=C%2B%2B'">
+                            <div class="cert-overlay">
+                                <i class="fas fa-search-plus"></i>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <h4>C++ Programming</h4>
+                            <p>Programming Fundamentals</p>
+                            <span class="cert-tag">Completed</span>
+                        </div>
+                    </div>
+
+                    <div class="cert-card-image" data-cert="hackerrank">
+                        <div class="cert-image-wrapper">
+                            <img src="images/hackerrank python basic.png" alt="HackerRank Python" onerror="this.src='https://via.placeholder.com/400x300/10b981/ffffff?text=HackerRank+Python'">
+                            <div class="cert-overlay">
+                                <i class="fas fa-search-plus"></i>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <h4>Python Basic</h4>
+                            <p>HackerRank</p>
+                            <span class="cert-tag">5-Star Rating</span>
+                        </div>
+                    </div>
+
+                    <div class="cert-card-image" data-cert="edunet">
+                        <div class="cert-image-wrapper">
+                            <img src="images/EduNet 4 weeks internship ai.png" alt="EduNet AI Internship" onerror="this.src='https://via.placeholder.com/400x300/ec4899/ffffff?text=AI+Internship'">
+                            <div class="cert-overlay">
+                                <i class="fas fa-search-plus"></i>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <h4>4 Weeks AI Internship</h4>
+                            <p>EduNet Foundation</p>
+                            <span class="cert-tag">Completed</span>
+                        </div>
+                    </div>
+
+                    <div class="cert-card-image" data-cert="agnirva">
+                        <div class="cert-image-wrapper">
+                            <img src="images/THE AGNIRVA SPACE INTERNSHIP_.png" alt="Agnirva Space Internship" onerror="this.src='https://via.placeholder.com/400x300/f59e0b/ffffff?text=Space+Internship'">
+                            <div class="cert-overlay">
+                                <i class="fas fa-search-plus"></i>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <h4>Space Internship</h4>
+                            <p>The Agnirva</p>
+                            <span class="cert-tag">Completed</span>
+                        </div>
+                    </div>
+
+                    <div class="cert-card-image" data-cert="isro">
+                        <div class="cert-image-wrapper">
+                            <img src="images/ISRO_.png" alt="ISRO Certificate" onerror="this.src='https://via.placeholder.com/400x300/6366f1/ffffff?text=ISRO'">
+                            <div class="cert-overlay">
+                                <i class="fas fa-search-plus"></i>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <h4>ISRO Program</h4>
+                            <p>Indian Space Research Organisation</p>
+                            <span class="cert-tag">Achievement</span>
+                        </div>
+                    </div>
+
+                    <div class="cert-card-image" data-cert="hackathon1">
+                        <div class="cert-image-wrapper">
+                            <img src="images/Hack the cosmos certificate of participation.jpg" alt="Hack the Cosmos" onerror="this.src='https://via.placeholder.com/400x300/ef4444/ffffff?text=Hackathon'">
+                            <div class="cert-overlay">
+                                <i class="fas fa-search-plus"></i>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <h4>Hack the Cosmos</h4>
+                            <p>Hackathon Participation</p>
+                            <span class="cert-tag">Participant</span>
+                        </div>
+                    </div>
+
+                    <div class="cert-card-image" data-cert="hackathon2">
+                        <div class="cert-image-wrapper">
+                            <img src="images/Hackthone 2 SharpALthon-Sharpsysjpg.jpg" alt="SharpALthon" onerror="this.src='https://via.placeholder.com/400x300/ef4444/ffffff?text=SharpALthon'">
+                            <div class="cert-overlay">
+                                <i class="fas fa-search-plus"></i>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <h4>SharpALthon</h4>
+                            <p>Sharpsys Technologies</p>
+                            <span class="cert-tag">Participant</span>
+                        </div>
+                    </div>
+
+                    <div class="cert-card-image" data-cert="hackathon3">
+                        <div class="cert-image-wrapper">
+                            <img src="images/Hackthone participate 1.jpg" alt="Hackathon Participation" onerror="this.src='https://via.placeholder.com/400x300/ef4444/ffffff?text=Hackathon'">
+                            <div class="cert-overlay">
+                                <i class="fas fa-search-plus"></i>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <h4>Hackathon Participation</h4>
+                            <p>Technical Event</p>
+                            <span class="cert-tag">Participant</span>
+                        </div>
+                    </div>
+
+                    <div class="cert-card-image" data-cert="adobe">
+                        <div class="cert-image-wrapper">
+                            <img src="images/Adobe participation certificate.png" alt="Adobe Participation" onerror="this.src='https://via.placeholder.com/400x300/ff0000/ffffff?text=Adobe'">
+                            <div class="cert-overlay">
+                                <i class="fas fa-search-plus"></i>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <h4>Adobe Workshop</h4>
+                            <p>Adobe Systems</p>
+                            <span class="cert-tag">Participant</span>
+                        </div>
+                    </div>
+
+                    <div class="cert-card-image" data-cert="degree">
+                        <div class="cert-image-wrapper">
+                            <img src="images/DEGREE IN A DAY.png" alt="Degree in a Day" onerror="this.src='https://via.placeholder.com/400x300/8b5cf6/ffffff?text=Degree+Day'">
+                            <div class="cert-overlay">
+                                <i class="fas fa-search-plus"></i>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <h4>Degree in a Day</h4>
+                            <p>Academic Program</p>
+                            <span class="cert-tag">Completed</span>
+                        </div>
+                    </div>
+
+                    <div class="cert-card-image" data-cert="ieee">
+                        <div class="cert-image-wrapper">
+                            <img src="images/IEEE QUIZ.png" alt="IEEE Quiz" onerror="this.src='https://via.placeholder.com/400x300/10b981/ffffff?text=IEEE+Quiz'">
+                            <div class="cert-overlay">
+                                <i class="fas fa-search-plus"></i>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <h4>IEEE Quiz</h4>
+                            <p>IEEE Organization</p>
+                            <span class="cert-tag">Achievement</span>
+                        </div>
+                    </div>
+
+                    <div class="cert-card-image" data-cert="nep">
+                        <div class="cert-image-wrapper">
+                            <img src="images/NEP QUIZ.png" alt="NEP Quiz" onerror="this.src='https://via.placeholder.com/400x300/f59e0b/ffffff?text=NEP+Quiz'">
+                            <div class="cert-overlay">
+                                <i class="fas fa-search-plus"></i>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <h4>NEP Quiz</h4>
+                            <p>National Education Policy</p>
+                            <span class="cert-tag">Achievement</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Certificate Modal -->
+        <div class="cert-modal" id="certModal">
+            <span class="cert-modal-close">&times;</span>
+            <img class="cert-modal-content" id="certModalImg">
+            <div class="cert-modal-caption" id="certModalCaption"></div>
+        </div>
+    </section>
+
+    <!-- E-Curricula Section -->
+    <section id="curricula" class="section curricula-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Academic Progress</span>
+                <h2 class="section-title">E-Curricula Completion</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="curricula-content">
+                <div class="progress-circle-container">
+                    <svg class="progress-ring" width="200" height="200">
+                        <circle class="progress-ring-bg" cx="100" cy="100" r="90"></circle>
+                        <circle class="progress-ring-fill" cx="100" cy="100" r="90"></circle>
+                    </svg>
+                    <div class="progress-text">
+                        <span class="progress-number">100%</span>
+                        <span class="progress-label">Complete</span>
+                    </div>
+                </div>
+
+                <div class="units-grid">
+                    <div class="unit-card">
+                        <div class="unit-header">
+                            <h3>Unit 1</h3>
+                            <span class="unit-status"><i class="fas fa-check-circle"></i> Complete</span>
+                        </div>
+                        <div class="sessions">
+                            <div class="session"><i class="fas fa-check"></i> Session 1</div>
+                            <div class="session"><i class="fas fa-check"></i> Session 2</div>
+                            <div class="session"><i class="fas fa-check"></i> Session 3</div>
+                            <div class="session"><i class="fas fa-check"></i> Session 4</div>
+                        </div>
+                    </div>
+
+                    <div class="unit-card">
+                        <div class="unit-header">
+                            <h3>Unit 2</h3>
+                            <span class="unit-status"><i class="fas fa-check-circle"></i> Complete</span>
+                        </div>
+                        <div class="sessions">
+                            <div class="session"><i class="fas fa-check"></i> Session 1</div>
+                            <div class="session"><i class="fas fa-check"></i> Session 2</div>
+                            <div class="session"><i class="fas fa-check"></i> Session 3</div>
+                            <div class="session"><i class="fas fa-check"></i> Session 4</div>
+                        </div>
+                    </div>
+
+                    <div class="unit-card">
+                        <div class="unit-header">
+                            <h3>Unit 3</h3>
+                            <span class="unit-status"><i class="fas fa-check-circle"></i> Complete</span>
+                        </div>
+                        <div class="sessions">
+                            <div class="session"><i class="fas fa-check"></i> Session 1</div>
+                            <div class="session"><i class="fas fa-check"></i> Session 2</div>
+                            <div class="session"><i class="fas fa-check"></i> Session 3</div>
+                            <div class="session"><i class="fas fa-check"></i> Session 4</div>
+                        </div>
+                    </div>
+
+                    <div class="unit-card">
+                        <div class="unit-header">
+                            <h3>Unit 4</h3>
+                            <span class="unit-status"><i class="fas fa-check-circle"></i> Complete</span>
+                        </div>
+                        <div class="sessions">
+                            <div class="session"><i class="fas fa-check"></i> Session 1</div>
+                            <div class="session"><i class="fas fa-check"></i> Session 2</div>
+                            <div class="session"><i class="fas fa-check"></i> Session 3</div>
+                            <div class="session"><i class="fas fa-check"></i> Session 4</div>
+                        </div>
+                    </div>
+
+                    <div class="unit-card">
+                        <div class="unit-header">
+                            <h3>Unit 5</h3>
+                            <span class="unit-status"><i class="fas fa-check-circle"></i> Complete</span>
+                        </div>
+                        <div class="sessions">
+                            <div class="session"><i class="fas fa-check"></i> Session 1</div>
+                            <div class="session"><i class="fas fa-check"></i> Session 2</div>
+                            <div class="session"><i class="fas fa-check"></i> Session 3</div>
+                            <div class="session"><i class="fas fa-check"></i> Session 4</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="total-sessions">
+                    <i class="fas fa-book-open"></i>
+                    <p><strong>Total Sessions Completed:</strong> 20/20</p>
+                </div>
+            </div>
+
+            <div class="curricula-proof-section">
+                <h3 class="proof-title"><i class="fas fa-certificate"></i> E-Curricula Completion Proof</h3>
+                <div class="proof-card" id="curriculaProofCard">
+                    <div class="proof-image-wrapper">
+                        <img src="e-learning-proof/e-learning-proof.jpg" alt="E-Curricula Completion Proof" class="curricula-proof-img">
+                        <div class="proof-overlay">
+                            <i class="fas fa-search-plus"></i>
+                            <p>Click to view full size</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HackerRank Section -->
+    <section id="hackerrank" class="section hackerrank-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Coding Challenges</span>
+                <h2 class="section-title">HackerRank Solutions</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="hackerrank-stats">
+                <div class="hr-stat">
+                    <i class="fas fa-ranking-star"></i>
+                    <h3>556197</h3>
+                    <p>Global Rank</p>
+                </div>
+                <div class="hr-stat">
+                    <i class="fas fa-star"></i>
+                    <h3>235/400</h3>
+                    <p>Total Points</p>
+                </div>
+                <div class="hr-stat">
+                    <i class="fas fa-trophy"></i>
+                    <h3>5★ JavaScript</h3>
+                    <p>Rating</p>
+                </div>
+                <div class="hr-stat">
+                    <i class="fas fa-database"></i>
+                    <h3>5★ SQL</h3>
+                    <p>Rating</p>
+                </div>
+            </div>
+
+            <div class="problems-tabs">
+                <button class="tab-btn active" data-tab="easy">Easy Problems</button>
+                <button class="tab-btn" data-tab="medium">Medium Problems</button>
+                <button class="tab-btn" data-tab="hard">Hard Problems</button>
+            </div>
+
+            <div class="problems-content">
+                <!-- Easy Problems -->
+                <div class="tab-content active" id="easy">
+                    <div class="problems-grid">
+                        <div class="problem-card">
+                            <div class="problem-header">
+                                <h4>Say "Hello, World!" With Python</h4>
+                                <span class="difficulty easy-badge">Easy</span>
+                            </div>
+                            <div class="problem-details">
+                                <p><i class="fas fa-trophy"></i> Max Score: 5</p>
+                                <p><i class="fas fa-chart-line"></i> Success Rate: 96.15%</p>
+                                <p><i class="fas fa-check-circle"></i> Status: Solved</p>
+                            </div>
+                            <p class="problem-desc">Basic Python print statement and syntax fundamentals.</p>
+                        </div>
+
+                        <div class="problem-card">
+                            <div class="problem-header">
+                                <h4>Python If-Else</h4>
+                                <span class="difficulty easy-badge">Easy</span>
+                            </div>
+                            <div class="problem-details">
+                                <p><i class="fas fa-trophy"></i> Max Score: 10</p>
+                                <p><i class="fas fa-chart-line"></i> Success Rate: 89.70%</p>
+                                <p><i class="fas fa-check-circle"></i> Status: Solved</p>
+                            </div>
+                            <p class="problem-desc">Conditional statements and control flow in Python.</p>
+                        </div>
+
+                        <div class="problem-card">
+                            <div class="problem-header">
+                                <h4>Arithmetic Operators</h4>
+                                <span class="difficulty easy-badge">Easy</span>
+                            </div>
+                            <div class="problem-details">
+                                <p><i class="fas fa-trophy"></i> Max Score: 10</p>
+                                <p><i class="fas fa-chart-line"></i> Success Rate: 97.28%</p>
+                                <p><i class="fas fa-check-circle"></i> Status: Solved</p>
+                            </div>
+                            <p class="problem-desc">Mathematical operations and operator usage.</p>
+                        </div>
+
+                        <div class="problem-card">
+                            <div class="problem-header">
+                                <h4>Python: Division</h4>
+                                <span class="difficulty easy-badge">Easy</span>
+                            </div>
+                            <div class="problem-details">
+                                <p><i class="fas fa-trophy"></i> Max Score: 10</p>
+                                <p><i class="fas fa-chart-line"></i> Success Rate: 98.69%</p>
+                                <p><i class="fas fa-check-circle"></i> Status: Solved</p>
+                            </div>
+                            <p class="problem-desc">Division operators and type handling in Python.</p>
+                        </div>
+
+                        <div class="problem-card">
+                            <div class="problem-header">
+                                <h4>Loops</h4>
+                                <span class="difficulty easy-badge">Easy</span>
+                            </div>
+                            <div class="problem-details">
+                                <p><i class="fas fa-trophy"></i> Max Score: 10</p>
+                                <p><i class="fas fa-chart-line"></i> Success Rate: 98.07%</p>
+                                <p><i class="fas fa-check-circle"></i> Status: Solved</p>
+                            </div>
+                            <p class="problem-desc">Loop constructs and iteration in Python.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Medium Problems -->
+                <div class="tab-content" id="medium">
+                    <div class="problems-grid">
+                        <div class="problem-card">
+                            <div class="problem-header">
+                                <h4>Write a Function</h4>
+                                <span class="difficulty medium-badge">Medium</span>
+                            </div>
+                            <div class="problem-details">
+                                <p><i class="fas fa-trophy"></i> Max Score: 10</p>
+                                <p><i class="fas fa-chart-line"></i> Success Rate: 90.39%</p>
+                                <p><i class="fas fa-check-circle"></i> Status: Solved</p>
+                            </div>
+                            <p class="problem-desc">Function definition, leap year algorithm, and conditional logic.</p>
+                        </div>
+
+                        <div class="problem-card">
+                            <div class="problem-header">
+                                <h4>Default Arguments</h4>
+                                <span class="difficulty medium-badge">Medium</span>
+                            </div>
+                            <div class="problem-details">
+                                <p><i class="fas fa-trophy"></i> Max Score: 30</p>
+                                <p><i class="fas fa-chart-line"></i> Success Rate: 78.89%</p>
+                                <p><i class="fas fa-check-circle"></i> Status: Solved</p>
+                            </div>
+                            <p class="problem-desc">Advanced function concepts with default parameters.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hard Problems -->
+                <div class="tab-content" id="hard">
+                    <div class="problems-grid">
+                        <div class="problem-card">
+                            <div class="problem-header">
+                                <h4>Maximize It!</h4>
+                                <span class="difficulty hard-badge">Hard</span>
+                            </div>
+                            <div class="problem-details">
+                                <p><i class="fas fa-trophy"></i> Max Score: 50</p>
+                                <p><i class="fas fa-chart-line"></i> Success Rate: 83.15%</p>
+                                <p><i class="fas fa-check-circle"></i> Status: Solved</p>
+                            </div>
+                            <p class="problem-desc">Combinatorial problem-solving using itertools and optimization techniques.</p>
+                        </div>
+
+                        <div class="problem-card">
+                            <div class="problem-header">
+                                <h4>Matrix Script</h4>
+                                <span class="difficulty hard-badge">Hard</span>
+                            </div>
+                            <div class="problem-details">
+                                <p><i class="fas fa-trophy"></i> Max Score: 100</p>
+                                <p><i class="fas fa-chart-line"></i> Success Rate: 89.63%</p>
+                                <p><i class="fas fa-check-circle"></i> Status: Solved</p>
+                            </div>
+                            <p class="problem-desc">Advanced string manipulation and regular expressions.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- HackerRank Proof Screenshots -->
+            <div class="hackerrank-proofs">
+                <h3 class="proof-title"><i class="fas fa-camera"></i> Solution Proofs</h3>
+                <div class="proofs-grid">
+                    <div class="proof-card" data-proof="easy">
+                        <div class="proof-image-wrapper">
+                            <img src="hackrank proof/easy.jpg" alt="Easy Problems Proof" onerror="this.src='https://via.placeholder.com/600x400/10b981/ffffff?text=Easy+Problems'">
+                            <div class="proof-overlay">
+                                <i class="fas fa-search-plus"></i>
+                            </div>
+                        </div>
+                        <div class="proof-info">
+                            <h4>Easy Level Problems</h4>
+                            <p>5+ Problems Solved</p>
+                            <span class="difficulty easy-badge">✓ Verified</span>
+                        </div>
+                    </div>
+
+                    <div class="proof-card" data-proof="medium">
+                        <div class="proof-image-wrapper">
+                            <img src="hackrank proof/medium.jpg" alt="Medium Problems Proof" onerror="this.src='https://via.placeholder.com/600x400/f59e0b/ffffff?text=Medium+Problems'">
+                            <div class="proof-overlay">
+                                <i class="fas fa-search-plus"></i>
+                            </div>
+                        </div>
+                        <div class="proof-info">
+                            <h4>Medium Level Problems</h4>
+                            <p>2+ Problems Solved</p>
+                            <span class="difficulty medium-badge">✓ Verified</span>
+                        </div>
+                    </div>
+
+                    <div class="proof-card" data-proof="hard">
+                        <div class="proof-image-wrapper">
+                            <img src="hackrank proof/hard .jpg" alt="Hard Problems Proof" onerror="this.src='https://via.placeholder.com/600x400/ef4444/ffffff?text=Hard+Problems'">
+                            <div class="proof-overlay">
+                                <i class="fas fa-search-plus"></i>
+                            </div>
+                        </div>
+                        <div class="proof-info">
+                            <h4>Hard Level Problems</h4>
+                            <p>2+ Problems Solved</p>
+                            <span class="difficulty hard-badge">✓ Verified</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Proof Modal -->
+        <div class="proof-modal" id="proofModal">
+            <span class="proof-modal-close">&times;</span>
+            <img class="proof-modal-content" id="proofModalImg">
+            <div class="proof-modal-caption" id="proofModalCaption"></div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get In Touch</span>
+                <h2 class="section-title">Contact Me</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Email</h4>
+                            <a href="mailto:sharveswar007@gmail.com">sharveswar007@gmail.com</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-github"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>GitHub</h4>
+                            <a href="https://github.com/Sharveswar007" target="_blank">@Sharveswar007</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-linkedin"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>LinkedIn</h4>
+                            <a href="https://linkedin.com/in/sharveswar-madasamy" target="_blank">Sharveswar Madasamy</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Website</h4>
+                            <a href="https://sharveswar-madasamy-portifilo.netlify.app/" target="_blank">Portfolio Site</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" name="user_name" id="userName" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="user_email" id="userEmail" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" name="subject" id="subject" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea rows="5" name="message" id="message" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" id="submitBtn">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                        <div class="form-status" id="formStatus"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>Sharveswar M</h3>
+                    <p>21CSC203P – Advanced Programming Practice Portfolio</p>
+                    <p>SRM Institute of Science and Technology, Kattankulathur</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="#about">About</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#github">GitHub</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <h4>Connect</h4>
+                    <div class="social-icons">
+                        <a href="https://github.com/Sharveswar007" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://linkedin.com/in/sharveswar-madasamy" target="_blank"><i class="fab fa-linkedin"></i></a>
+                        <a href="mailto:sharveswar007@gmail.com"><i class="fas fa-envelope"></i></a>
+                        <a href="https://sharveswar-madasamy-portifilo.netlify.app/" target="_blank"><i class="fas fa-globe"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Sharveswar M. All Rights Reserved. | Created with <i class="fas fa-heart"></i> for APP Course</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
